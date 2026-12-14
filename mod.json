@@ -1,0 +1,9 @@
+{
+    “geode”: “5.0.0”,
+    “gd”: { “win”: “2.2081” },
+    “version”: “1.0.0”,
+    “id”: “streamer.giftspeed”,
+    “name”: “Gift Speed”,
+    “developer”: “streamer”,
+    “description”: “K faster, F9 slower, F10 reset. Changes game and audio speed.”
+}
